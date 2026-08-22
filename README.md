@@ -1,16 +1,23 @@
-## Hi there 👋
+# ¡Hola! Soy Gerardo Cerón 👋
 
-<!--
-**Gerardo-Ceron/Gerardo-Ceron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería en Desarrollo de Software enfocado en la creación de aplicaciones robustas, eficientes y centradas en el usuario. Me apasiona transformar lógica compleja en código limpio y soluciones tecnológicas estables.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologías y Herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- *Desarrollo Móvil Nativo:* Kotlin | Android Studio
+- *Desarrollo Web & Backend:* Python | JavaScript
+- *Maquetación y Estilos:* HTML5 | CSS3
+- *Control de Versiones:* Git & GitHub
+
+## 📂 Mis Proyectos Destacados
+
+(¡Pronto añadiré los enlaces a mis repositorios principales!)
+- *Proyecto Móvil:* Aplicación Android desarrollada en Kotlin enfocada en optimizar la experiencia del usuario.
+- *Proyecto Web:* Plataforma interactiva construida con JavaScript y Python.
+
+## 📈 En lo que estoy trabajando ahora
+
+- Profundizando en patrones de diseño para desarrollo móvil nativo.
+- Buscando mis primeras oportunidades como desarrollador Trainee / Junior o prácticas profesionales.
+
+📫 *¡Conectemos!* Puedes encontrarme también en mi perfil de Lysifix.
