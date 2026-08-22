@@ -11,9 +11,8 @@ Estudiante de Ingeniería en Desarrollo de Software enfocado en la creación de 
 
 ## 📂 Mis Proyectos Destacados
 
-(¡Pronto añadiré los enlaces a mis repositorios principales!)
-- *Proyecto Móvil:* Aplicación Android desarrollada en Kotlin enfocada en optimizar la experiencia del usuario.
-- *Proyecto Web:* Plataforma interactiva construida con JavaScript y Python.
+- *[📱 Snake App](https://github.com):* El clásico juego de la serpiente desarrollado de forma nativa para Android utilizando *Kotlin* y *Android Studio*, enfocado en una lógica de juego fluida.
+- *[🧮 Calculadora App](https://github.com):* Aplicación de calculadora nativa construida en Android Studio con *Kotlin*, implementando un diseño limpio y manejo eficiente de operaciones aritméticas.
 
 ## 📈 En lo que estoy trabajando ahora
 
