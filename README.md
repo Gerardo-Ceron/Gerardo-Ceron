@@ -1,6 +1,6 @@
 # ¡Hola! Soy Gerardo Cerón 👋
 
-Estudiante de Ingeniería en Desarrollo de Software enfocado en la creación de aplicaciones robustas, eficientes y centradas en el usuario. Me apasiona transformar lógica compleja en código limpio y soluciones tecnológicas estables.
+Detrás de Lysifix soy un estudiante de Ingeniería en Desarrollo de Software enfocado en la creación de aplicaciones robustas, eficientes y centradas en el usuario. Me apasiona transformar lógica compleja en código limpio y soluciones tecnológicas estables.
 
 ## 🚀 Tecnologías y Herramientas
 
