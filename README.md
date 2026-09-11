@@ -1,22 +1,28 @@
-# ¡Hola! Soy Gerardo Cerón 👋
+# Hi! I'm Gerardo Cerón 👋
 
-Detrás de Lysifix soy un estudiante de Ingeniería en Desarrollo de Software enfocado en la creación de aplicaciones robustas, eficientes y centradas en el usuario. Me apasiona transformar lógica compleja en código limpio y soluciones tecnológicas estables.
+Behind *Lysifix*, I am a Software Engineering student focused on process automation, web development, and efficient logical solutions. I am passionate about transforming complex operational problems into clean, scalable code and stable technological solutions.
 
-## 🚀 Tecnologías y Herramientas
+---
 
-- *Desarrollo Móvil Nativo:* Kotlin | Android Studio
-- *Desarrollo Web & Backend:* Python | JavaScript
-- *Maquetación y Estilos:* HTML5 | CSS3
-- *Control de Versiones:* Git & GitHub
+## 🚀 Technologies & Tools
 
-## 📂 Mis Proyectos Destacados
+* *Core Languages:* Python | JavaScript
+* *Web Development & Backend:* Flask | Django | HTML5 | CSS3
+* *Automation & APIs:* Custom Scripting | API Integration (Mailgun) | Web Scraping (Selenium, BeautifulSoup) | Messaging Bots (Telegram / Discord)
+* *Databases:* SQLite | PostgreSQL | MySQL
+* *Version Control:* Git & GitHub
 
-- *[📱 Snake App](https://github.com):* El clásico juego de la serpiente desarrollado de forma nativa para Android utilizando *Kotlin* y *Android Studio*, enfocado en una lógica de juego fluida.
-- *[🧮 Calculadora App](https://github.com):* Aplicación de calculadora nativa construida en Android Studio con *Kotlin*, implementando un diseño limpio y manejo eficiente de operaciones aritméticas.
+---
 
-## 📈 En lo que estoy trabajando ahora
+## 📁 Featured Projects
 
-- Profundizando en patrones de diseño para desarrollo móvil nativo.
-- Buscando mis primeras oportunidades como desarrollador Trainee / Junior o prácticas profesionales.
+* *[Lysifix Portfolio](https://lysifix.dev):* My main website and optimized interactive portfolio, built to showcase my web deployment capabilities.
+* *Automation & Data Scripts:* Dedicated repositories for bulk data processing (Excel/CSV file cleaning) and logical financial performance tools.
+* *Integrations & Web Scraping:* Development of interactive bots and automated scripts for real-time data extraction.
 
-📫 *¡Conectemos!* Puedes encontrarme también en mi perfil de Lysifix.
+---
+
+## 🛠️ What I'm Working On Now
+
+* Perfecting advanced backend integrations with Flask and automating corporate email delivery workflows.
+* Offering specialized global development services on Fiverr.
